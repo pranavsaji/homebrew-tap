@@ -1,11 +1,11 @@
 cask "talktomyhand" do
-  version "1.2.5"
-  sha256 "bbed4410295e8439e30d0164218144af851758df3e303b54e4f7f3906b561ff4"
+  version "1.3.0"
+  sha256 "2420c91c8c6d870c4ecd169c181618714441a30a04976c9c0b9d79aa1dac6d86"
 
   url "https://github.com/pranavsaji/talktomyhand-releases/releases/download/v#{version}/Talktomyhand-#{version}.dmg"
-  name "Talktomyhand"
+  name "Talk to My Hand"
   desc "Voice dictation that types clean text at the cursor"
-  homepage "https://talktomyhand-api.vercel.app/"
+  homepage "https://talktomyhand.app/"
 
   livecheck do
     url :url
