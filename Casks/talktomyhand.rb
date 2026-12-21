@@ -1,6 +1,6 @@
 cask "talktomyhand" do
-  version "1.4.0"
-  sha256 "c53ff3a2bb66182766d953895dc00fc96286a50bdf1b0024731734869d19a581"
+  version "1.4.1"
+  sha256 "37a65c69daf4f68e51f0ccc1fafc52957e1fe5e5cca6712827a8a5c7ee32d221"
 
   url "https://github.com/pranavsaji/talktomyhand-releases/releases/download/v#{version}/Talktomyhand-#{version}.dmg"
   name "Talk to My Hand"
