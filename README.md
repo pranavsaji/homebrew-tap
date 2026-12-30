@@ -6,4 +6,4 @@
 brew install pranavsaji/tap/talktomyhand
 ```
 
-Update with `brew upgrade talktomyhand`. Needs macOS 14 or later on Apple silicon.
+The app updates itself; `brew upgrade --greedy talktomyhand` also works. Needs macOS 14 or later on Apple silicon.

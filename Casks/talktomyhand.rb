@@ -1,6 +1,6 @@
 cask "talktomyhand" do
-  version "1.5.0"
-  sha256 "6b12ea7fbe9c46e717cdc14468d4cf1a769fe2ac88651fb045d553433db52edf"
+  version "1.6.0"
+  sha256 "c775f1e17499aa6277c95ae8674da6a9bd918d96e4486458a16d973dfbc1ef41"
 
   url "https://github.com/pranavsaji/talktomyhand-releases/releases/download/v#{version}/Talktomyhand-#{version}.dmg"
   name "Talk to My Hand"
@@ -12,6 +12,7 @@ cask "talktomyhand" do
     strategy :github_latest
   end
 
+  auto_updates true
   depends_on arch: :arm64
   depends_on macos: :sonoma
 
